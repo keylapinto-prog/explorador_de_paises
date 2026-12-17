@@ -44,7 +44,11 @@ No abras el archivo con doble clic: utiliza Live Server.
 7. Descarga los datos en formato JSON.
 
 ## Autor
-Escribe aquí tu nombre y apellido.
+Keyla Pinto.
 
-## Fecha
-Escribe aquí la fecha de entrega.
+## Fechas
+17/12/2026
+
+
+## Captura de pantalla
+![Captura de la aplicación](captura.png)
