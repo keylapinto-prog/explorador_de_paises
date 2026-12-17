@@ -1,0 +1,2252 @@
+[
+  {
+    "codigo": "ABW",
+    "pais": "Aruba",
+    "capital": "Oranjestad",
+    "region": "Americas",
+    "area": 180,
+    "bandera": "https://flagcdn.com/w40/aw.png",
+    "simbolo": "🇦🇼"
+  },
+  {
+    "codigo": "AFG",
+    "pais": "Afghanistan",
+    "capital": "Kabul",
+    "region": "Asia",
+    "area": 652230,
+    "bandera": "https://flagcdn.com/w40/af.png",
+    "simbolo": "🇦🇫"
+  },
+  {
+    "codigo": "AGO",
+    "pais": "Angola",
+    "capital": "Luanda",
+    "region": "Africa",
+    "area": 1246700,
+    "bandera": "https://flagcdn.com/w40/ao.png",
+    "simbolo": "🇦🇴"
+  },
+  {
+    "codigo": "AIA",
+    "pais": "Anguilla",
+    "capital": "The Valley",
+    "region": "Americas",
+    "area": 91,
+    "bandera": "https://flagcdn.com/w40/ai.png",
+    "simbolo": "🇦🇮"
+  },
+  {
+    "codigo": "ALA",
+    "pais": "Åland Islands",
+    "capital": "Mariehamn",
+    "region": "Europe",
+    "area": 1580,
+    "bandera": "https://flagcdn.com/w40/ax.png",
+    "simbolo": "🇦🇽"
+  },
+  {
+    "codigo": "ALB",
+    "pais": "Albania",
+    "capital": "Tirana",
+    "region": "Europe",
+    "area": 28748,
+    "bandera": "https://flagcdn.com/w40/al.png",
+    "simbolo": "🇦🇱"
+  },
+  {
+    "codigo": "AND",
+    "pais": "Andorra",
+    "capital": "Andorra la Vella",
+    "region": "Europe",
+    "area": 468,
+    "bandera": "https://flagcdn.com/w40/ad.png",
+    "simbolo": "🇦🇩"
+  },
+  {
+    "codigo": "ARE",
+    "pais": "United Arab Emirates",
+    "capital": "Abu Dhabi",
+    "region": "Asia",
+    "area": 83600,
+    "bandera": "https://flagcdn.com/w40/ae.png",
+    "simbolo": "🇦🇪"
+  },
+  {
+    "codigo": "ARG",
+    "pais": "Argentina",
+    "capital": "Buenos Aires",
+    "region": "Americas",
+    "area": 2780400,
+    "bandera": "https://flagcdn.com/w40/ar.png",
+    "simbolo": "🇦🇷"
+  },
+  {
+    "codigo": "ARM",
+    "pais": "Armenia",
+    "capital": "Yerevan",
+    "region": "Asia",
+    "area": 29743,
+    "bandera": "https://flagcdn.com/w40/am.png",
+    "simbolo": "🇦🇲"
+  },
+  {
+    "codigo": "ASM",
+    "pais": "American Samoa",
+    "capital": "Pago Pago",
+    "region": "Oceania",
+    "area": 199,
+    "bandera": "https://flagcdn.com/w40/as.png",
+    "simbolo": "🇦🇸"
+  },
+  {
+    "codigo": "ATA",
+    "pais": "Antarctica",
+    "capital": "Sin capital registrada",
+    "region": "Antarctic",
+    "area": 14000000,
+    "bandera": "https://flagcdn.com/w40/aq.png",
+    "simbolo": "🇦🇶"
+  },
+  {
+    "codigo": "ATF",
+    "pais": "French Southern and Antarctic Lands",
+    "capital": "Port-aux-Français",
+    "region": "Antarctic",
+    "area": 7747,
+    "bandera": "https://flagcdn.com/w40/tf.png",
+    "simbolo": "🇹🇫"
+  },
+  {
+    "codigo": "ATG",
+    "pais": "Antigua and Barbuda",
+    "capital": "Saint John's",
+    "region": "Americas",
+    "area": 442,
+    "bandera": "https://flagcdn.com/w40/ag.png",
+    "simbolo": "🇦🇬"
+  },
+  {
+    "codigo": "AUS",
+    "pais": "Australia",
+    "capital": "Canberra",
+    "region": "Oceania",
+    "area": 7692024,
+    "bandera": "https://flagcdn.com/w40/au.png",
+    "simbolo": "🇦🇺"
+  },
+  {
+    "codigo": "AUT",
+    "pais": "Austria",
+    "capital": "Vienna",
+    "region": "Europe",
+    "area": 83871,
+    "bandera": "https://flagcdn.com/w40/at.png",
+    "simbolo": "🇦🇹"
+  },
+  {
+    "codigo": "AZE",
+    "pais": "Azerbaijan",
+    "capital": "Baku",
+    "region": "Asia",
+    "area": 86600,
+    "bandera": "https://flagcdn.com/w40/az.png",
+    "simbolo": "🇦🇿"
+  },
+  {
+    "codigo": "BDI",
+    "pais": "Burundi",
+    "capital": "Gitega",
+    "region": "Africa",
+    "area": 27834,
+    "bandera": "https://flagcdn.com/w40/bi.png",
+    "simbolo": "🇧🇮"
+  },
+  {
+    "codigo": "BEL",
+    "pais": "Belgium",
+    "capital": "Brussels",
+    "region": "Europe",
+    "area": 30528,
+    "bandera": "https://flagcdn.com/w40/be.png",
+    "simbolo": "🇧🇪"
+  },
+  {
+    "codigo": "BEN",
+    "pais": "Benin",
+    "capital": "Porto-Novo",
+    "region": "Africa",
+    "area": 112622,
+    "bandera": "https://flagcdn.com/w40/bj.png",
+    "simbolo": "🇧🇯"
+  },
+  {
+    "codigo": "BFA",
+    "pais": "Burkina Faso",
+    "capital": "Ouagadougou",
+    "region": "Africa",
+    "area": 272967,
+    "bandera": "https://flagcdn.com/w40/bf.png",
+    "simbolo": "🇧🇫"
+  },
+  {
+    "codigo": "BGD",
+    "pais": "Bangladesh",
+    "capital": "Dhaka",
+    "region": "Asia",
+    "area": 147570,
+    "bandera": "https://flagcdn.com/w40/bd.png",
+    "simbolo": "🇧🇩"
+  },
+  {
+    "codigo": "BGR",
+    "pais": "Bulgaria",
+    "capital": "Sofia",
+    "region": "Europe",
+    "area": 110879,
+    "bandera": "https://flagcdn.com/w40/bg.png",
+    "simbolo": "🇧🇬"
+  },
+  {
+    "codigo": "BHR",
+    "pais": "Bahrain",
+    "capital": "Manama",
+    "region": "Asia",
+    "area": 765,
+    "bandera": "https://flagcdn.com/w40/bh.png",
+    "simbolo": "🇧🇭"
+  },
+  {
+    "codigo": "BHS",
+    "pais": "Bahamas",
+    "capital": "Nassau",
+    "region": "Americas",
+    "area": 13943,
+    "bandera": "https://flagcdn.com/w40/bs.png",
+    "simbolo": "🇧🇸"
+  },
+  {
+    "codigo": "BIH",
+    "pais": "Bosnia and Herzegovina",
+    "capital": "Sarajevo",
+    "region": "Europe",
+    "area": 51209,
+    "bandera": "https://flagcdn.com/w40/ba.png",
+    "simbolo": "🇧🇦"
+  },
+  {
+    "codigo": "BLM",
+    "pais": "Saint Barthélemy",
+    "capital": "Gustavia",
+    "region": "Americas",
+    "area": 21,
+    "bandera": "https://flagcdn.com/w40/bl.png",
+    "simbolo": "🇧🇱"
+  },
+  {
+    "codigo": "SHN",
+    "pais": "Saint Helena, Ascension and Tristan da Cunha",
+    "capital": "Jamestown",
+    "region": "Africa",
+    "area": 394,
+    "bandera": "https://flagcdn.com/w40/sh.png",
+    "simbolo": "🇸🇭"
+  },
+  {
+    "codigo": "BLR",
+    "pais": "Belarus",
+    "capital": "Minsk",
+    "region": "Europe",
+    "area": 207600,
+    "bandera": "https://flagcdn.com/w40/by.png",
+    "simbolo": "🇧🇾"
+  },
+  {
+    "codigo": "BLZ",
+    "pais": "Belize",
+    "capital": "Belmopan",
+    "region": "Americas",
+    "area": 22966,
+    "bandera": "https://flagcdn.com/w40/bz.png",
+    "simbolo": "🇧🇿"
+  },
+  {
+    "codigo": "BMU",
+    "pais": "Bermuda",
+    "capital": "Hamilton",
+    "region": "Americas",
+    "area": 54,
+    "bandera": "https://flagcdn.com/w40/bm.png",
+    "simbolo": "🇧🇲"
+  },
+  {
+    "codigo": "BOL",
+    "pais": "Bolivia",
+    "capital": "Sucre",
+    "region": "Americas",
+    "area": 1098581,
+    "bandera": "https://flagcdn.com/w40/bo.png",
+    "simbolo": "🇧🇴"
+  },
+  {
+    "codigo": "BES",
+    "pais": "Caribbean Netherlands",
+    "capital": "Kralendijk",
+    "region": "Americas",
+    "area": 328,
+    "bandera": "https://flagcdn.com/w40/bq.png",
+    "simbolo": ""
+  },
+  {
+    "codigo": "BRA",
+    "pais": "Brazil",
+    "capital": "Brasília",
+    "region": "Americas",
+    "area": 8515767,
+    "bandera": "https://flagcdn.com/w40/br.png",
+    "simbolo": "🇧🇷"
+  },
+  {
+    "codigo": "BRB",
+    "pais": "Barbados",
+    "capital": "Bridgetown",
+    "region": "Americas",
+    "area": 430,
+    "bandera": "https://flagcdn.com/w40/bb.png",
+    "simbolo": "🇧🇧"
+  },
+  {
+    "codigo": "BRN",
+    "pais": "Brunei",
+    "capital": "Bandar Seri Begawan",
+    "region": "Asia",
+    "area": 5765,
+    "bandera": "https://flagcdn.com/w40/bn.png",
+    "simbolo": "🇧🇳"
+  },
+  {
+    "codigo": "BTN",
+    "pais": "Bhutan",
+    "capital": "Thimphu",
+    "region": "Asia",
+    "area": 38394,
+    "bandera": "https://flagcdn.com/w40/bt.png",
+    "simbolo": "🇧🇹"
+  },
+  {
+    "codigo": "BVT",
+    "pais": "Bouvet Island",
+    "capital": "Sin capital registrada",
+    "region": "Antarctic",
+    "area": 49,
+    "bandera": "https://flagcdn.com/w40/bv.png",
+    "simbolo": "🇧🇻"
+  },
+  {
+    "codigo": "BWA",
+    "pais": "Botswana",
+    "capital": "Gaborone",
+    "region": "Africa",
+    "area": 582000,
+    "bandera": "https://flagcdn.com/w40/bw.png",
+    "simbolo": "🇧🇼"
+  },
+  {
+    "codigo": "CAF",
+    "pais": "Central African Republic",
+    "capital": "Bangui",
+    "region": "Africa",
+    "area": 622984,
+    "bandera": "https://flagcdn.com/w40/cf.png",
+    "simbolo": "🇨🇫"
+  },
+  {
+    "codigo": "CAN",
+    "pais": "Canada",
+    "capital": "Ottawa",
+    "region": "Americas",
+    "area": 9984670,
+    "bandera": "https://flagcdn.com/w40/ca.png",
+    "simbolo": "🇨🇦"
+  },
+  {
+    "codigo": "CCK",
+    "pais": "Cocos (Keeling) Islands",
+    "capital": "West Island",
+    "region": "Oceania",
+    "area": 14,
+    "bandera": "https://flagcdn.com/w40/cc.png",
+    "simbolo": "🇨🇨"
+  },
+  {
+    "codigo": "CHE",
+    "pais": "Switzerland",
+    "capital": "Bern",
+    "region": "Europe",
+    "area": 41284,
+    "bandera": "https://flagcdn.com/w40/ch.png",
+    "simbolo": "🇨🇭"
+  },
+  {
+    "codigo": "CHL",
+    "pais": "Chile",
+    "capital": "Santiago",
+    "region": "Americas",
+    "area": 756102,
+    "bandera": "https://flagcdn.com/w40/cl.png",
+    "simbolo": "🇨🇱"
+  },
+  {
+    "codigo": "CHN",
+    "pais": "China",
+    "capital": "Beijing",
+    "region": "Asia",
+    "area": 9706961,
+    "bandera": "https://flagcdn.com/w40/cn.png",
+    "simbolo": "🇨🇳"
+  },
+  {
+    "codigo": "CIV",
+    "pais": "Ivory Coast",
+    "capital": "Yamoussoukro",
+    "region": "Africa",
+    "area": 322463,
+    "bandera": "https://flagcdn.com/w40/ci.png",
+    "simbolo": "🇨🇮"
+  },
+  {
+    "codigo": "CMR",
+    "pais": "Cameroon",
+    "capital": "Yaoundé",
+    "region": "Africa",
+    "area": 475442,
+    "bandera": "https://flagcdn.com/w40/cm.png",
+    "simbolo": "🇨🇲"
+  },
+  {
+    "codigo": "COD",
+    "pais": "DR Congo",
+    "capital": "Kinshasa",
+    "region": "Africa",
+    "area": 2344858,
+    "bandera": "https://flagcdn.com/w40/cd.png",
+    "simbolo": "🇨🇩"
+  },
+  {
+    "codigo": "COG",
+    "pais": "Congo",
+    "capital": "Brazzaville",
+    "region": "Africa",
+    "area": 342000,
+    "bandera": "https://flagcdn.com/w40/cg.png",
+    "simbolo": "🇨🇬"
+  },
+  {
+    "codigo": "COK",
+    "pais": "Cook Islands",
+    "capital": "Avarua",
+    "region": "Oceania",
+    "area": 236,
+    "bandera": "https://flagcdn.com/w40/ck.png",
+    "simbolo": "🇨🇰"
+  },
+  {
+    "codigo": "COL",
+    "pais": "Colombia",
+    "capital": "Bogotá",
+    "region": "Americas",
+    "area": 1141748,
+    "bandera": "https://flagcdn.com/w40/co.png",
+    "simbolo": "🇨🇴"
+  },
+  {
+    "codigo": "COM",
+    "pais": "Comoros",
+    "capital": "Moroni",
+    "region": "Africa",
+    "area": 1862,
+    "bandera": "https://flagcdn.com/w40/km.png",
+    "simbolo": "🇰🇲"
+  },
+  {
+    "codigo": "CPV",
+    "pais": "Cape Verde",
+    "capital": "Praia",
+    "region": "Africa",
+    "area": 4033,
+    "bandera": "https://flagcdn.com/w40/cv.png",
+    "simbolo": "🇨🇻"
+  },
+  {
+    "codigo": "CRI",
+    "pais": "Costa Rica",
+    "capital": "San José",
+    "region": "Americas",
+    "area": 51100,
+    "bandera": "https://flagcdn.com/w40/cr.png",
+    "simbolo": "🇨🇷"
+  },
+  {
+    "codigo": "CUB",
+    "pais": "Cuba",
+    "capital": "Havana",
+    "region": "Americas",
+    "area": 109884,
+    "bandera": "https://flagcdn.com/w40/cu.png",
+    "simbolo": "🇨🇺"
+  },
+  {
+    "codigo": "CUW",
+    "pais": "Curaçao",
+    "capital": "Willemstad",
+    "region": "Americas",
+    "area": 444,
+    "bandera": "https://flagcdn.com/w40/cw.png",
+    "simbolo": "🇨🇼"
+  },
+  {
+    "codigo": "CXR",
+    "pais": "Christmas Island",
+    "capital": "Flying Fish Cove",
+    "region": "Oceania",
+    "area": 135,
+    "bandera": "https://flagcdn.com/w40/cx.png",
+    "simbolo": "🇨🇽"
+  },
+  {
+    "codigo": "CYM",
+    "pais": "Cayman Islands",
+    "capital": "George Town",
+    "region": "Americas",
+    "area": 264,
+    "bandera": "https://flagcdn.com/w40/ky.png",
+    "simbolo": "🇰🇾"
+  },
+  {
+    "codigo": "CYP",
+    "pais": "Cyprus",
+    "capital": "Nicosia",
+    "region": "Europe",
+    "area": 9251,
+    "bandera": "https://flagcdn.com/w40/cy.png",
+    "simbolo": "🇨🇾"
+  },
+  {
+    "codigo": "CZE",
+    "pais": "Czechia",
+    "capital": "Prague",
+    "region": "Europe",
+    "area": 78865,
+    "bandera": "https://flagcdn.com/w40/cz.png",
+    "simbolo": "🇨🇿"
+  },
+  {
+    "codigo": "DEU",
+    "pais": "Germany",
+    "capital": "Berlin",
+    "region": "Europe",
+    "area": 357114,
+    "bandera": "https://flagcdn.com/w40/de.png",
+    "simbolo": "🇩🇪"
+  },
+  {
+    "codigo": "DJI",
+    "pais": "Djibouti",
+    "capital": "Djibouti",
+    "region": "Africa",
+    "area": 23200,
+    "bandera": "https://flagcdn.com/w40/dj.png",
+    "simbolo": "🇩🇯"
+  },
+  {
+    "codigo": "DMA",
+    "pais": "Dominica",
+    "capital": "Roseau",
+    "region": "Americas",
+    "area": 751,
+    "bandera": "https://flagcdn.com/w40/dm.png",
+    "simbolo": "🇩🇲"
+  },
+  {
+    "codigo": "DNK",
+    "pais": "Denmark",
+    "capital": "Copenhagen",
+    "region": "Europe",
+    "area": 43094,
+    "bandera": "https://flagcdn.com/w40/dk.png",
+    "simbolo": "🇩🇰"
+  },
+  {
+    "codigo": "DOM",
+    "pais": "Dominican Republic",
+    "capital": "Santo Domingo",
+    "region": "Americas",
+    "area": 48671,
+    "bandera": "https://flagcdn.com/w40/do.png",
+    "simbolo": "🇩🇴"
+  },
+  {
+    "codigo": "DZA",
+    "pais": "Algeria",
+    "capital": "Algiers",
+    "region": "Africa",
+    "area": 2381741,
+    "bandera": "https://flagcdn.com/w40/dz.png",
+    "simbolo": "🇩🇿"
+  },
+  {
+    "codigo": "ECU",
+    "pais": "Ecuador",
+    "capital": "Quito",
+    "region": "Americas",
+    "area": 276841,
+    "bandera": "https://flagcdn.com/w40/ec.png",
+    "simbolo": "🇪🇨"
+  },
+  {
+    "codigo": "EGY",
+    "pais": "Egypt",
+    "capital": "Cairo",
+    "region": "Africa",
+    "area": 1002450,
+    "bandera": "https://flagcdn.com/w40/eg.png",
+    "simbolo": "🇪🇬"
+  },
+  {
+    "codigo": "ERI",
+    "pais": "Eritrea",
+    "capital": "Asmara",
+    "region": "Africa",
+    "area": 117600,
+    "bandera": "https://flagcdn.com/w40/er.png",
+    "simbolo": "🇪🇷"
+  },
+  {
+    "codigo": "ESH",
+    "pais": "Western Sahara",
+    "capital": "El Aaiún",
+    "region": "Africa",
+    "area": 266000,
+    "bandera": "https://flagcdn.com/w40/eh.png",
+    "simbolo": "🇪🇭"
+  },
+  {
+    "codigo": "ESP",
+    "pais": "Spain",
+    "capital": "Madrid",
+    "region": "Europe",
+    "area": 505992,
+    "bandera": "https://flagcdn.com/w40/es.png",
+    "simbolo": "🇪🇸"
+  },
+  {
+    "codigo": "EST",
+    "pais": "Estonia",
+    "capital": "Tallinn",
+    "region": "Europe",
+    "area": 45227,
+    "bandera": "https://flagcdn.com/w40/ee.png",
+    "simbolo": "🇪🇪"
+  },
+  {
+    "codigo": "ETH",
+    "pais": "Ethiopia",
+    "capital": "Addis Ababa",
+    "region": "Africa",
+    "area": 1104300,
+    "bandera": "https://flagcdn.com/w40/et.png",
+    "simbolo": "🇪🇹"
+  },
+  {
+    "codigo": "FIN",
+    "pais": "Finland",
+    "capital": "Helsinki",
+    "region": "Europe",
+    "area": 338424,
+    "bandera": "https://flagcdn.com/w40/fi.png",
+    "simbolo": "🇫🇮"
+  },
+  {
+    "codigo": "FJI",
+    "pais": "Fiji",
+    "capital": "Suva",
+    "region": "Oceania",
+    "area": 18272,
+    "bandera": "https://flagcdn.com/w40/fj.png",
+    "simbolo": "🇫🇯"
+  },
+  {
+    "codigo": "FLK",
+    "pais": "Falkland Islands",
+    "capital": "Stanley",
+    "region": "Americas",
+    "area": 12173,
+    "bandera": "https://flagcdn.com/w40/fk.png",
+    "simbolo": "🇫🇰"
+  },
+  {
+    "codigo": "FRA",
+    "pais": "France",
+    "capital": "Paris",
+    "region": "Europe",
+    "area": 551695,
+    "bandera": "https://flagcdn.com/w40/fr.png",
+    "simbolo": "🇫🇷"
+  },
+  {
+    "codigo": "FRO",
+    "pais": "Faroe Islands",
+    "capital": "Tórshavn",
+    "region": "Europe",
+    "area": 1393,
+    "bandera": "https://flagcdn.com/w40/fo.png",
+    "simbolo": "🇫🇴"
+  },
+  {
+    "codigo": "FSM",
+    "pais": "Micronesia",
+    "capital": "Palikir",
+    "region": "Oceania",
+    "area": 702,
+    "bandera": "https://flagcdn.com/w40/fm.png",
+    "simbolo": "🇫🇲"
+  },
+  {
+    "codigo": "GAB",
+    "pais": "Gabon",
+    "capital": "Libreville",
+    "region": "Africa",
+    "area": 267668,
+    "bandera": "https://flagcdn.com/w40/ga.png",
+    "simbolo": "🇬🇦"
+  },
+  {
+    "codigo": "GBR",
+    "pais": "United Kingdom",
+    "capital": "London",
+    "region": "Europe",
+    "area": 242900,
+    "bandera": "https://flagcdn.com/w40/gb.png",
+    "simbolo": "🇬🇧"
+  },
+  {
+    "codigo": "GEO",
+    "pais": "Georgia",
+    "capital": "Tbilisi",
+    "region": "Asia",
+    "area": 69700,
+    "bandera": "https://flagcdn.com/w40/ge.png",
+    "simbolo": "🇬🇪"
+  },
+  {
+    "codigo": "GGY",
+    "pais": "Guernsey",
+    "capital": "St. Peter Port",
+    "region": "Europe",
+    "area": 78,
+    "bandera": "https://flagcdn.com/w40/gg.png",
+    "simbolo": "🇬🇬"
+  },
+  {
+    "codigo": "GHA",
+    "pais": "Ghana",
+    "capital": "Accra",
+    "region": "Africa",
+    "area": 238533,
+    "bandera": "https://flagcdn.com/w40/gh.png",
+    "simbolo": "🇬🇭"
+  },
+  {
+    "codigo": "GIB",
+    "pais": "Gibraltar",
+    "capital": "Gibraltar",
+    "region": "Europe",
+    "area": 6,
+    "bandera": "https://flagcdn.com/w40/gi.png",
+    "simbolo": "🇬🇮"
+  },
+  {
+    "codigo": "GIN",
+    "pais": "Guinea",
+    "capital": "Conakry",
+    "region": "Africa",
+    "area": 245857,
+    "bandera": "https://flagcdn.com/w40/gn.png",
+    "simbolo": "🇬🇳"
+  },
+  {
+    "codigo": "GLP",
+    "pais": "Guadeloupe",
+    "capital": "Basse-Terre",
+    "region": "Americas",
+    "area": 1628,
+    "bandera": "https://flagcdn.com/w40/gp.png",
+    "simbolo": "🇬🇵"
+  },
+  {
+    "codigo": "GMB",
+    "pais": "Gambia",
+    "capital": "Banjul",
+    "region": "Africa",
+    "area": 10689,
+    "bandera": "https://flagcdn.com/w40/gm.png",
+    "simbolo": "🇬🇲"
+  },
+  {
+    "codigo": "GNB",
+    "pais": "Guinea-Bissau",
+    "capital": "Bissau",
+    "region": "Africa",
+    "area": 36125,
+    "bandera": "https://flagcdn.com/w40/gw.png",
+    "simbolo": "🇬🇼"
+  },
+  {
+    "codigo": "GNQ",
+    "pais": "Equatorial Guinea",
+    "capital": "Ciudad de la Paz",
+    "region": "Africa",
+    "area": 28051,
+    "bandera": "https://flagcdn.com/w40/gq.png",
+    "simbolo": "🇬🇶"
+  },
+  {
+    "codigo": "GRC",
+    "pais": "Greece",
+    "capital": "Athens",
+    "region": "Europe",
+    "area": 131990,
+    "bandera": "https://flagcdn.com/w40/gr.png",
+    "simbolo": "🇬🇷"
+  },
+  {
+    "codigo": "GRD",
+    "pais": "Grenada",
+    "capital": "St. George's",
+    "region": "Americas",
+    "area": 344,
+    "bandera": "https://flagcdn.com/w40/gd.png",
+    "simbolo": "🇬🇩"
+  },
+  {
+    "codigo": "GRL",
+    "pais": "Greenland",
+    "capital": "Nuuk",
+    "region": "Americas",
+    "area": 2166086,
+    "bandera": "https://flagcdn.com/w40/gl.png",
+    "simbolo": "🇬🇱"
+  },
+  {
+    "codigo": "GTM",
+    "pais": "Guatemala",
+    "capital": "Guatemala City",
+    "region": "Americas",
+    "area": 108889,
+    "bandera": "https://flagcdn.com/w40/gt.png",
+    "simbolo": "🇬🇹"
+  },
+  {
+    "codigo": "GUF",
+    "pais": "French Guiana",
+    "capital": "Cayenne",
+    "region": "Americas",
+    "area": 83534,
+    "bandera": "https://flagcdn.com/w40/gf.png",
+    "simbolo": "🇬🇫"
+  },
+  {
+    "codigo": "GUM",
+    "pais": "Guam",
+    "capital": "Hagåtña",
+    "region": "Oceania",
+    "area": 549,
+    "bandera": "https://flagcdn.com/w40/gu.png",
+    "simbolo": "🇬🇺"
+  },
+  {
+    "codigo": "GUY",
+    "pais": "Guyana",
+    "capital": "Georgetown",
+    "region": "Americas",
+    "area": 214969,
+    "bandera": "https://flagcdn.com/w40/gy.png",
+    "simbolo": "🇬🇾"
+  },
+  {
+    "codigo": "HKG",
+    "pais": "Hong Kong",
+    "capital": "City of Victoria",
+    "region": "Asia",
+    "area": 1104,
+    "bandera": "https://flagcdn.com/w40/hk.png",
+    "simbolo": "🇭🇰"
+  },
+  {
+    "codigo": "HMD",
+    "pais": "Heard Island and McDonald Islands",
+    "capital": "Sin capital registrada",
+    "region": "Antarctic",
+    "area": 412,
+    "bandera": "https://flagcdn.com/w40/hm.png",
+    "simbolo": "🇭🇲"
+  },
+  {
+    "codigo": "HND",
+    "pais": "Honduras",
+    "capital": "Tegucigalpa",
+    "region": "Americas",
+    "area": 112492,
+    "bandera": "https://flagcdn.com/w40/hn.png",
+    "simbolo": "🇭🇳"
+  },
+  {
+    "codigo": "HRV",
+    "pais": "Croatia",
+    "capital": "Zagreb",
+    "region": "Europe",
+    "area": 56594,
+    "bandera": "https://flagcdn.com/w40/hr.png",
+    "simbolo": "🇭🇷"
+  },
+  {
+    "codigo": "HTI",
+    "pais": "Haiti",
+    "capital": "Port-au-Prince",
+    "region": "Americas",
+    "area": 27750,
+    "bandera": "https://flagcdn.com/w40/ht.png",
+    "simbolo": "🇭🇹"
+  },
+  {
+    "codigo": "HUN",
+    "pais": "Hungary",
+    "capital": "Budapest",
+    "region": "Europe",
+    "area": 93028,
+    "bandera": "https://flagcdn.com/w40/hu.png",
+    "simbolo": "🇭🇺"
+  },
+  {
+    "codigo": "IDN",
+    "pais": "Indonesia",
+    "capital": "Jakarta",
+    "region": "Asia",
+    "area": 1904569,
+    "bandera": "https://flagcdn.com/w40/id.png",
+    "simbolo": "🇮🇩"
+  },
+  {
+    "codigo": "IMN",
+    "pais": "Isle of Man",
+    "capital": "Douglas",
+    "region": "Europe",
+    "area": 572,
+    "bandera": "https://flagcdn.com/w40/im.png",
+    "simbolo": "🇮🇲"
+  },
+  {
+    "codigo": "IND",
+    "pais": "India",
+    "capital": "New Delhi",
+    "region": "Asia",
+    "area": 3287590,
+    "bandera": "https://flagcdn.com/w40/in.png",
+    "simbolo": "🇮🇳"
+  },
+  {
+    "codigo": "IOT",
+    "pais": "British Indian Ocean Territory",
+    "capital": "Diego Garcia",
+    "region": "Africa",
+    "area": 60,
+    "bandera": "https://flagcdn.com/w40/io.png",
+    "simbolo": "🇮🇴"
+  },
+  {
+    "codigo": "IRL",
+    "pais": "Ireland",
+    "capital": "Dublin",
+    "region": "Europe",
+    "area": 70273,
+    "bandera": "https://flagcdn.com/w40/ie.png",
+    "simbolo": "🇮🇪"
+  },
+  {
+    "codigo": "IRN",
+    "pais": "Iran",
+    "capital": "Tehran",
+    "region": "Asia",
+    "area": 1648195,
+    "bandera": "https://flagcdn.com/w40/ir.png",
+    "simbolo": "🇮🇷"
+  },
+  {
+    "codigo": "IRQ",
+    "pais": "Iraq",
+    "capital": "Baghdad",
+    "region": "Asia",
+    "area": 438317,
+    "bandera": "https://flagcdn.com/w40/iq.png",
+    "simbolo": "🇮🇶"
+  },
+  {
+    "codigo": "ISL",
+    "pais": "Iceland",
+    "capital": "Reykjavik",
+    "region": "Europe",
+    "area": 103000,
+    "bandera": "https://flagcdn.com/w40/is.png",
+    "simbolo": "🇮🇸"
+  },
+  {
+    "codigo": "ISR",
+    "pais": "Israel",
+    "capital": "Jerusalem",
+    "region": "Asia",
+    "area": 20770,
+    "bandera": "https://flagcdn.com/w40/il.png",
+    "simbolo": "🇮🇱"
+  },
+  {
+    "codigo": "ITA",
+    "pais": "Italy",
+    "capital": "Rome",
+    "region": "Europe",
+    "area": 301336,
+    "bandera": "https://flagcdn.com/w40/it.png",
+    "simbolo": "🇮🇹"
+  },
+  {
+    "codigo": "JAM",
+    "pais": "Jamaica",
+    "capital": "Kingston",
+    "region": "Americas",
+    "area": 10991,
+    "bandera": "https://flagcdn.com/w40/jm.png",
+    "simbolo": "🇯🇲"
+  },
+  {
+    "codigo": "JEY",
+    "pais": "Jersey",
+    "capital": "Saint Helier",
+    "region": "Europe",
+    "area": 116,
+    "bandera": "https://flagcdn.com/w40/je.png",
+    "simbolo": "🇯🇪"
+  },
+  {
+    "codigo": "JOR",
+    "pais": "Jordan",
+    "capital": "Amman",
+    "region": "Asia",
+    "area": 89342,
+    "bandera": "https://flagcdn.com/w40/jo.png",
+    "simbolo": "🇯🇴"
+  },
+  {
+    "codigo": "JPN",
+    "pais": "Japan",
+    "capital": "Tokyo",
+    "region": "Asia",
+    "area": 377930,
+    "bandera": "https://flagcdn.com/w40/jp.png",
+    "simbolo": "🇯🇵"
+  },
+  {
+    "codigo": "KAZ",
+    "pais": "Kazakhstan",
+    "capital": "Astana",
+    "region": "Asia",
+    "area": 2724900,
+    "bandera": "https://flagcdn.com/w40/kz.png",
+    "simbolo": "🇰🇿"
+  },
+  {
+    "codigo": "KEN",
+    "pais": "Kenya",
+    "capital": "Nairobi",
+    "region": "Africa",
+    "area": 580367,
+    "bandera": "https://flagcdn.com/w40/ke.png",
+    "simbolo": "🇰🇪"
+  },
+  {
+    "codigo": "KGZ",
+    "pais": "Kyrgyzstan",
+    "capital": "Bishkek",
+    "region": "Asia",
+    "area": 199951,
+    "bandera": "https://flagcdn.com/w40/kg.png",
+    "simbolo": "🇰🇬"
+  },
+  {
+    "codigo": "KHM",
+    "pais": "Cambodia",
+    "capital": "Phnom Penh",
+    "region": "Asia",
+    "area": 181035,
+    "bandera": "https://flagcdn.com/w40/kh.png",
+    "simbolo": "🇰🇭"
+  },
+  {
+    "codigo": "KIR",
+    "pais": "Kiribati",
+    "capital": "South Tarawa",
+    "region": "Oceania",
+    "area": 811,
+    "bandera": "https://flagcdn.com/w40/ki.png",
+    "simbolo": "🇰🇮"
+  },
+  {
+    "codigo": "KNA",
+    "pais": "Saint Kitts and Nevis",
+    "capital": "Basseterre",
+    "region": "Americas",
+    "area": 261,
+    "bandera": "https://flagcdn.com/w40/kn.png",
+    "simbolo": "🇰🇳"
+  },
+  {
+    "codigo": "KOR",
+    "pais": "South Korea",
+    "capital": "Seoul",
+    "region": "Asia",
+    "area": 100210,
+    "bandera": "https://flagcdn.com/w40/kr.png",
+    "simbolo": "🇰🇷"
+  },
+  {
+    "codigo": "UNK",
+    "pais": "Kosovo",
+    "capital": "Pristina",
+    "region": "Europe",
+    "area": 10908,
+    "bandera": "https://flagcdn.com/w40/xk.png",
+    "simbolo": "🇽🇰"
+  },
+  {
+    "codigo": "KWT",
+    "pais": "Kuwait",
+    "capital": "Kuwait City",
+    "region": "Asia",
+    "area": 17818,
+    "bandera": "https://flagcdn.com/w40/kw.png",
+    "simbolo": "🇰🇼"
+  },
+  {
+    "codigo": "LAO",
+    "pais": "Laos",
+    "capital": "Vientiane",
+    "region": "Asia",
+    "area": 236800,
+    "bandera": "https://flagcdn.com/w40/la.png",
+    "simbolo": "🇱🇦"
+  },
+  {
+    "codigo": "LBN",
+    "pais": "Lebanon",
+    "capital": "Beirut",
+    "region": "Asia",
+    "area": 10452,
+    "bandera": "https://flagcdn.com/w40/lb.png",
+    "simbolo": "🇱🇧"
+  },
+  {
+    "codigo": "LBR",
+    "pais": "Liberia",
+    "capital": "Monrovia",
+    "region": "Africa",
+    "area": 111369,
+    "bandera": "https://flagcdn.com/w40/lr.png",
+    "simbolo": "🇱🇷"
+  },
+  {
+    "codigo": "LBY",
+    "pais": "Libya",
+    "capital": "Tripoli",
+    "region": "Africa",
+    "area": 1759540,
+    "bandera": "https://flagcdn.com/w40/ly.png",
+    "simbolo": "🇱🇾"
+  },
+  {
+    "codigo": "LCA",
+    "pais": "Saint Lucia",
+    "capital": "Castries",
+    "region": "Americas",
+    "area": 616,
+    "bandera": "https://flagcdn.com/w40/lc.png",
+    "simbolo": "🇱🇨"
+  },
+  {
+    "codigo": "LIE",
+    "pais": "Liechtenstein",
+    "capital": "Vaduz",
+    "region": "Europe",
+    "area": 160,
+    "bandera": "https://flagcdn.com/w40/li.png",
+    "simbolo": "🇱🇮"
+  },
+  {
+    "codigo": "LKA",
+    "pais": "Sri Lanka",
+    "capital": "Colombo",
+    "region": "Asia",
+    "area": 65610,
+    "bandera": "https://flagcdn.com/w40/lk.png",
+    "simbolo": "🇱🇰"
+  },
+  {
+    "codigo": "LSO",
+    "pais": "Lesotho",
+    "capital": "Maseru",
+    "region": "Africa",
+    "area": 30355,
+    "bandera": "https://flagcdn.com/w40/ls.png",
+    "simbolo": "🇱🇸"
+  },
+  {
+    "codigo": "LTU",
+    "pais": "Lithuania",
+    "capital": "Vilnius",
+    "region": "Europe",
+    "area": 65300,
+    "bandera": "https://flagcdn.com/w40/lt.png",
+    "simbolo": "🇱🇹"
+  },
+  {
+    "codigo": "LUX",
+    "pais": "Luxembourg",
+    "capital": "Luxembourg",
+    "region": "Europe",
+    "area": 2586,
+    "bandera": "https://flagcdn.com/w40/lu.png",
+    "simbolo": "🇱🇺"
+  },
+  {
+    "codigo": "LVA",
+    "pais": "Latvia",
+    "capital": "Riga",
+    "region": "Europe",
+    "area": 64559,
+    "bandera": "https://flagcdn.com/w40/lv.png",
+    "simbolo": "🇱🇻"
+  },
+  {
+    "codigo": "MAC",
+    "pais": "Macau",
+    "capital": "Sin capital registrada",
+    "region": "Asia",
+    "area": 30,
+    "bandera": "https://flagcdn.com/w40/mo.png",
+    "simbolo": "🇲🇴"
+  },
+  {
+    "codigo": "MAF",
+    "pais": "Saint Martin",
+    "capital": "Marigot",
+    "region": "Americas",
+    "area": 53,
+    "bandera": "https://flagcdn.com/w40/mf.png",
+    "simbolo": "🇲🇫"
+  },
+  {
+    "codigo": "MAR",
+    "pais": "Morocco",
+    "capital": "Rabat",
+    "region": "Africa",
+    "area": 446550,
+    "bandera": "https://flagcdn.com/w40/ma.png",
+    "simbolo": "🇲🇦"
+  },
+  {
+    "codigo": "MCO",
+    "pais": "Monaco",
+    "capital": "Monaco",
+    "region": "Europe",
+    "area": 2.02,
+    "bandera": "https://flagcdn.com/w40/mc.png",
+    "simbolo": "🇲🇨"
+  },
+  {
+    "codigo": "MDA",
+    "pais": "Moldova",
+    "capital": "Chișinău",
+    "region": "Europe",
+    "area": 33846,
+    "bandera": "https://flagcdn.com/w40/md.png",
+    "simbolo": "🇲🇩"
+  },
+  {
+    "codigo": "MDG",
+    "pais": "Madagascar",
+    "capital": "Antananarivo",
+    "region": "Africa",
+    "area": 587041,
+    "bandera": "https://flagcdn.com/w40/mg.png",
+    "simbolo": "🇲🇬"
+  },
+  {
+    "codigo": "MDV",
+    "pais": "Maldives",
+    "capital": "Malé",
+    "region": "Asia",
+    "area": 300,
+    "bandera": "https://flagcdn.com/w40/mv.png",
+    "simbolo": "🇲🇻"
+  },
+  {
+    "codigo": "MEX",
+    "pais": "Mexico",
+    "capital": "Mexico City",
+    "region": "Americas",
+    "area": 1964375,
+    "bandera": "https://flagcdn.com/w40/mx.png",
+    "simbolo": "🇲🇽"
+  },
+  {
+    "codigo": "MHL",
+    "pais": "Marshall Islands",
+    "capital": "Majuro",
+    "region": "Oceania",
+    "area": 181,
+    "bandera": "https://flagcdn.com/w40/mh.png",
+    "simbolo": "🇲🇭"
+  },
+  {
+    "codigo": "MKD",
+    "pais": "North Macedonia",
+    "capital": "Skopje",
+    "region": "Europe",
+    "area": 25713,
+    "bandera": "https://flagcdn.com/w40/mk.png",
+    "simbolo": "🇲🇰"
+  },
+  {
+    "codigo": "MLI",
+    "pais": "Mali",
+    "capital": "Bamako",
+    "region": "Africa",
+    "area": 1240192,
+    "bandera": "https://flagcdn.com/w40/ml.png",
+    "simbolo": "🇲🇱"
+  },
+  {
+    "codigo": "MLT",
+    "pais": "Malta",
+    "capital": "Valletta",
+    "region": "Europe",
+    "area": 316,
+    "bandera": "https://flagcdn.com/w40/mt.png",
+    "simbolo": "🇲🇹"
+  },
+  {
+    "codigo": "MMR",
+    "pais": "Myanmar",
+    "capital": "Naypyidaw",
+    "region": "Asia",
+    "area": 676578,
+    "bandera": "https://flagcdn.com/w40/mm.png",
+    "simbolo": "🇲🇲"
+  },
+  {
+    "codigo": "MNE",
+    "pais": "Montenegro",
+    "capital": "Podgorica",
+    "region": "Europe",
+    "area": 13812,
+    "bandera": "https://flagcdn.com/w40/me.png",
+    "simbolo": "🇲🇪"
+  },
+  {
+    "codigo": "MNG",
+    "pais": "Mongolia",
+    "capital": "Ulan Bator",
+    "region": "Asia",
+    "area": 1564110,
+    "bandera": "https://flagcdn.com/w40/mn.png",
+    "simbolo": "🇲🇳"
+  },
+  {
+    "codigo": "MNP",
+    "pais": "Northern Mariana Islands",
+    "capital": "Saipan",
+    "region": "Oceania",
+    "area": 464,
+    "bandera": "https://flagcdn.com/w40/mp.png",
+    "simbolo": "🇲🇵"
+  },
+  {
+    "codigo": "MOZ",
+    "pais": "Mozambique",
+    "capital": "Maputo",
+    "region": "Africa",
+    "area": 801590,
+    "bandera": "https://flagcdn.com/w40/mz.png",
+    "simbolo": "🇲🇿"
+  },
+  {
+    "codigo": "MRT",
+    "pais": "Mauritania",
+    "capital": "Nouakchott",
+    "region": "Africa",
+    "area": 1030700,
+    "bandera": "https://flagcdn.com/w40/mr.png",
+    "simbolo": "🇲🇷"
+  },
+  {
+    "codigo": "MSR",
+    "pais": "Montserrat",
+    "capital": "Plymouth",
+    "region": "Americas",
+    "area": 102,
+    "bandera": "https://flagcdn.com/w40/ms.png",
+    "simbolo": "🇲🇸"
+  },
+  {
+    "codigo": "MTQ",
+    "pais": "Martinique",
+    "capital": "Fort-de-France",
+    "region": "Americas",
+    "area": 1128,
+    "bandera": "https://flagcdn.com/w40/mq.png",
+    "simbolo": "🇲🇶"
+  },
+  {
+    "codigo": "MUS",
+    "pais": "Mauritius",
+    "capital": "Port Louis",
+    "region": "Africa",
+    "area": 2040,
+    "bandera": "https://flagcdn.com/w40/mu.png",
+    "simbolo": "🇲🇺"
+  },
+  {
+    "codigo": "MWI",
+    "pais": "Malawi",
+    "capital": "Lilongwe",
+    "region": "Africa",
+    "area": 118484,
+    "bandera": "https://flagcdn.com/w40/mw.png",
+    "simbolo": "🇲🇼"
+  },
+  {
+    "codigo": "MYS",
+    "pais": "Malaysia",
+    "capital": "Kuala Lumpur",
+    "region": "Asia",
+    "area": 330803,
+    "bandera": "https://flagcdn.com/w40/my.png",
+    "simbolo": "🇲🇾"
+  },
+  {
+    "codigo": "MYT",
+    "pais": "Mayotte",
+    "capital": "Mamoudzou",
+    "region": "Africa",
+    "area": 374,
+    "bandera": "https://flagcdn.com/w40/yt.png",
+    "simbolo": "🇾🇹"
+  },
+  {
+    "codigo": "NAM",
+    "pais": "Namibia",
+    "capital": "Windhoek",
+    "region": "Africa",
+    "area": 825615,
+    "bandera": "https://flagcdn.com/w40/na.png",
+    "simbolo": "🇳🇦"
+  },
+  {
+    "codigo": "NCL",
+    "pais": "New Caledonia",
+    "capital": "Nouméa",
+    "region": "Oceania",
+    "area": 18575,
+    "bandera": "https://flagcdn.com/w40/nc.png",
+    "simbolo": "🇳🇨"
+  },
+  {
+    "codigo": "NER",
+    "pais": "Niger",
+    "capital": "Niamey",
+    "region": "Africa",
+    "area": 1267000,
+    "bandera": "https://flagcdn.com/w40/ne.png",
+    "simbolo": "🇳🇪"
+  },
+  {
+    "codigo": "NFK",
+    "pais": "Norfolk Island",
+    "capital": "Kingston",
+    "region": "Oceania",
+    "area": 36,
+    "bandera": "https://flagcdn.com/w40/nf.png",
+    "simbolo": "🇳🇫"
+  },
+  {
+    "codigo": "NGA",
+    "pais": "Nigeria",
+    "capital": "Abuja",
+    "region": "Africa",
+    "area": 923768,
+    "bandera": "https://flagcdn.com/w40/ng.png",
+    "simbolo": "🇳🇬"
+  },
+  {
+    "codigo": "NIC",
+    "pais": "Nicaragua",
+    "capital": "Managua",
+    "region": "Americas",
+    "area": 130373,
+    "bandera": "https://flagcdn.com/w40/ni.png",
+    "simbolo": "🇳🇮"
+  },
+  {
+    "codigo": "NIU",
+    "pais": "Niue",
+    "capital": "Alofi",
+    "region": "Oceania",
+    "area": 260,
+    "bandera": "https://flagcdn.com/w40/nu.png",
+    "simbolo": "🇳🇺"
+  },
+  {
+    "codigo": "NLD",
+    "pais": "Netherlands",
+    "capital": "Amsterdam",
+    "region": "Europe",
+    "area": 41850,
+    "bandera": "https://flagcdn.com/w40/nl.png",
+    "simbolo": "🇳🇱"
+  },
+  {
+    "codigo": "NOR",
+    "pais": "Norway",
+    "capital": "Oslo",
+    "region": "Europe",
+    "area": 323802,
+    "bandera": "https://flagcdn.com/w40/no.png",
+    "simbolo": "🇳🇴"
+  },
+  {
+    "codigo": "NPL",
+    "pais": "Nepal",
+    "capital": "Kathmandu",
+    "region": "Asia",
+    "area": 147181,
+    "bandera": "https://flagcdn.com/w40/np.png",
+    "simbolo": "🇳🇵"
+  },
+  {
+    "codigo": "NRU",
+    "pais": "Nauru",
+    "capital": "Yaren",
+    "region": "Oceania",
+    "area": 21,
+    "bandera": "https://flagcdn.com/w40/nr.png",
+    "simbolo": "🇳🇷"
+  },
+  {
+    "codigo": "NZL",
+    "pais": "New Zealand",
+    "capital": "Wellington",
+    "region": "Oceania",
+    "area": 270467,
+    "bandera": "https://flagcdn.com/w40/nz.png",
+    "simbolo": "🇳🇿"
+  },
+  {
+    "codigo": "OMN",
+    "pais": "Oman",
+    "capital": "Muscat",
+    "region": "Asia",
+    "area": 309500,
+    "bandera": "https://flagcdn.com/w40/om.png",
+    "simbolo": "🇴🇲"
+  },
+  {
+    "codigo": "PAK",
+    "pais": "Pakistan",
+    "capital": "Islamabad",
+    "region": "Asia",
+    "area": 881912,
+    "bandera": "https://flagcdn.com/w40/pk.png",
+    "simbolo": "🇵🇰"
+  },
+  {
+    "codigo": "PAN",
+    "pais": "Panama",
+    "capital": "Panama City",
+    "region": "Americas",
+    "area": 75417,
+    "bandera": "https://flagcdn.com/w40/pa.png",
+    "simbolo": "🇵🇦"
+  },
+  {
+    "codigo": "PCN",
+    "pais": "Pitcairn Islands",
+    "capital": "Adamstown",
+    "region": "Oceania",
+    "area": 47,
+    "bandera": "https://flagcdn.com/w40/pn.png",
+    "simbolo": "🇵🇳"
+  },
+  {
+    "codigo": "PER",
+    "pais": "Peru",
+    "capital": "Lima",
+    "region": "Americas",
+    "area": 1285216,
+    "bandera": "https://flagcdn.com/w40/pe.png",
+    "simbolo": "🇵🇪"
+  },
+  {
+    "codigo": "PHL",
+    "pais": "Philippines",
+    "capital": "Manila",
+    "region": "Asia",
+    "area": 342353,
+    "bandera": "https://flagcdn.com/w40/ph.png",
+    "simbolo": "🇵🇭"
+  },
+  {
+    "codigo": "PLW",
+    "pais": "Palau",
+    "capital": "Ngerulmud",
+    "region": "Oceania",
+    "area": 459,
+    "bandera": "https://flagcdn.com/w40/pw.png",
+    "simbolo": "🇵🇼"
+  },
+  {
+    "codigo": "PNG",
+    "pais": "Papua New Guinea",
+    "capital": "Port Moresby",
+    "region": "Oceania",
+    "area": 462840,
+    "bandera": "https://flagcdn.com/w40/pg.png",
+    "simbolo": "🇵🇬"
+  },
+  {
+    "codigo": "POL",
+    "pais": "Poland",
+    "capital": "Warsaw",
+    "region": "Europe",
+    "area": 312679,
+    "bandera": "https://flagcdn.com/w40/pl.png",
+    "simbolo": "🇵🇱"
+  },
+  {
+    "codigo": "PRI",
+    "pais": "Puerto Rico",
+    "capital": "San Juan",
+    "region": "Americas",
+    "area": 8870,
+    "bandera": "https://flagcdn.com/w40/pr.png",
+    "simbolo": "🇵🇷"
+  },
+  {
+    "codigo": "PRK",
+    "pais": "North Korea",
+    "capital": "Pyongyang",
+    "region": "Asia",
+    "area": 120538,
+    "bandera": "https://flagcdn.com/w40/kp.png",
+    "simbolo": "🇰🇵"
+  },
+  {
+    "codigo": "PRT",
+    "pais": "Portugal",
+    "capital": "Lisbon",
+    "region": "Europe",
+    "area": 92090,
+    "bandera": "https://flagcdn.com/w40/pt.png",
+    "simbolo": "🇵🇹"
+  },
+  {
+    "codigo": "PRY",
+    "pais": "Paraguay",
+    "capital": "Asunción",
+    "region": "Americas",
+    "area": 406752,
+    "bandera": "https://flagcdn.com/w40/py.png",
+    "simbolo": "🇵🇾"
+  },
+  {
+    "codigo": "PSE",
+    "pais": "Palestine",
+    "capital": "Ramallah",
+    "region": "Asia",
+    "area": 6220,
+    "bandera": "https://flagcdn.com/w40/ps.png",
+    "simbolo": "🇵🇸"
+  },
+  {
+    "codigo": "PYF",
+    "pais": "French Polynesia",
+    "capital": "Papeetē",
+    "region": "Oceania",
+    "area": 4167,
+    "bandera": "https://flagcdn.com/w40/pf.png",
+    "simbolo": "🇵🇫"
+  },
+  {
+    "codigo": "QAT",
+    "pais": "Qatar",
+    "capital": "Doha",
+    "region": "Asia",
+    "area": 11586,
+    "bandera": "https://flagcdn.com/w40/qa.png",
+    "simbolo": "🇶🇦"
+  },
+  {
+    "codigo": "REU",
+    "pais": "Réunion",
+    "capital": "Saint-Denis",
+    "region": "Africa",
+    "area": 2511,
+    "bandera": "https://flagcdn.com/w40/re.png",
+    "simbolo": "🇷🇪"
+  },
+  {
+    "codigo": "ROU",
+    "pais": "Romania",
+    "capital": "Bucharest",
+    "region": "Europe",
+    "area": 238391,
+    "bandera": "https://flagcdn.com/w40/ro.png",
+    "simbolo": "🇷🇴"
+  },
+  {
+    "codigo": "RUS",
+    "pais": "Russia",
+    "capital": "Moscow",
+    "region": "Europe",
+    "area": 17098242,
+    "bandera": "https://flagcdn.com/w40/ru.png",
+    "simbolo": "🇷🇺"
+  },
+  {
+    "codigo": "RWA",
+    "pais": "Rwanda",
+    "capital": "Kigali",
+    "region": "Africa",
+    "area": 26338,
+    "bandera": "https://flagcdn.com/w40/rw.png",
+    "simbolo": "🇷🇼"
+  },
+  {
+    "codigo": "SAU",
+    "pais": "Saudi Arabia",
+    "capital": "Riyadh",
+    "region": "Asia",
+    "area": 2149690,
+    "bandera": "https://flagcdn.com/w40/sa.png",
+    "simbolo": "🇸🇦"
+  },
+  {
+    "codigo": "SDN",
+    "pais": "Sudan",
+    "capital": "Khartoum",
+    "region": "Africa",
+    "area": 1886068,
+    "bandera": "https://flagcdn.com/w40/sd.png",
+    "simbolo": "🇸🇩"
+  },
+  {
+    "codigo": "SEN",
+    "pais": "Senegal",
+    "capital": "Dakar",
+    "region": "Africa",
+    "area": 196722,
+    "bandera": "https://flagcdn.com/w40/sn.png",
+    "simbolo": "🇸🇳"
+  },
+  {
+    "codigo": "SGP",
+    "pais": "Singapore",
+    "capital": "Singapore",
+    "region": "Asia",
+    "area": 710,
+    "bandera": "https://flagcdn.com/w40/sg.png",
+    "simbolo": "🇸🇬"
+  },
+  {
+    "codigo": "SGS",
+    "pais": "South Georgia",
+    "capital": "King Edward Point",
+    "region": "Antarctic",
+    "area": 3903,
+    "bandera": "https://flagcdn.com/w40/gs.png",
+    "simbolo": "🇬🇸"
+  },
+  {
+    "codigo": "SJM",
+    "pais": "Svalbard and Jan Mayen",
+    "capital": "Longyearbyen",
+    "region": "Europe",
+    "area": -1,
+    "bandera": "https://flagcdn.com/w40/sj.png",
+    "simbolo": "🇸🇯"
+  },
+  {
+    "codigo": "SLB",
+    "pais": "Solomon Islands",
+    "capital": "Honiara",
+    "region": "Oceania",
+    "area": 28896,
+    "bandera": "https://flagcdn.com/w40/sb.png",
+    "simbolo": "🇸🇧"
+  },
+  {
+    "codigo": "SLE",
+    "pais": "Sierra Leone",
+    "capital": "Freetown",
+    "region": "Africa",
+    "area": 71740,
+    "bandera": "https://flagcdn.com/w40/sl.png",
+    "simbolo": "🇸🇱"
+  },
+  {
+    "codigo": "SLV",
+    "pais": "El Salvador",
+    "capital": "San Salvador",
+    "region": "Americas",
+    "area": 21041,
+    "bandera": "https://flagcdn.com/w40/sv.png",
+    "simbolo": "🇸🇻"
+  },
+  {
+    "codigo": "SMR",
+    "pais": "San Marino",
+    "capital": "City of San Marino",
+    "region": "Europe",
+    "area": 61,
+    "bandera": "https://flagcdn.com/w40/sm.png",
+    "simbolo": "🇸🇲"
+  },
+  {
+    "codigo": "SOM",
+    "pais": "Somalia",
+    "capital": "Mogadishu",
+    "region": "Africa",
+    "area": 637657,
+    "bandera": "https://flagcdn.com/w40/so.png",
+    "simbolo": "🇸🇴"
+  },
+  {
+    "codigo": "SPM",
+    "pais": "Saint Pierre and Miquelon",
+    "capital": "Saint-Pierre",
+    "region": "Americas",
+    "area": 242,
+    "bandera": "https://flagcdn.com/w40/pm.png",
+    "simbolo": "🇵🇲"
+  },
+  {
+    "codigo": "SRB",
+    "pais": "Serbia",
+    "capital": "Belgrade",
+    "region": "Europe",
+    "area": 88361,
+    "bandera": "https://flagcdn.com/w40/rs.png",
+    "simbolo": "🇷🇸"
+  },
+  {
+    "codigo": "SSD",
+    "pais": "South Sudan",
+    "capital": "Juba",
+    "region": "Africa",
+    "area": 619745,
+    "bandera": "https://flagcdn.com/w40/ss.png",
+    "simbolo": "🇸🇸"
+  },
+  {
+    "codigo": "STP",
+    "pais": "São Tomé and Príncipe",
+    "capital": "São Tomé",
+    "region": "Africa",
+    "area": 964,
+    "bandera": "https://flagcdn.com/w40/st.png",
+    "simbolo": "🇸🇹"
+  },
+  {
+    "codigo": "SUR",
+    "pais": "Suriname",
+    "capital": "Paramaribo",
+    "region": "Americas",
+    "area": 163820,
+    "bandera": "https://flagcdn.com/w40/sr.png",
+    "simbolo": "🇸🇷"
+  },
+  {
+    "codigo": "SVK",
+    "pais": "Slovakia",
+    "capital": "Bratislava",
+    "region": "Europe",
+    "area": 49037,
+    "bandera": "https://flagcdn.com/w40/sk.png",
+    "simbolo": "🇸🇰"
+  },
+  {
+    "codigo": "SVN",
+    "pais": "Slovenia",
+    "capital": "Ljubljana",
+    "region": "Europe",
+    "area": 20273,
+    "bandera": "https://flagcdn.com/w40/si.png",
+    "simbolo": "🇸🇮"
+  },
+  {
+    "codigo": "SWE",
+    "pais": "Sweden",
+    "capital": "Stockholm",
+    "region": "Europe",
+    "area": 450295,
+    "bandera": "https://flagcdn.com/w40/se.png",
+    "simbolo": "🇸🇪"
+  },
+  {
+    "codigo": "SWZ",
+    "pais": "Eswatini",
+    "capital": "Lobamba",
+    "region": "Africa",
+    "area": 17364,
+    "bandera": "https://flagcdn.com/w40/sz.png",
+    "simbolo": "🇸🇿"
+  },
+  {
+    "codigo": "SXM",
+    "pais": "Sint Maarten",
+    "capital": "Philipsburg",
+    "region": "Americas",
+    "area": 34,
+    "bandera": "https://flagcdn.com/w40/sx.png",
+    "simbolo": "🇸🇽"
+  },
+  {
+    "codigo": "SYC",
+    "pais": "Seychelles",
+    "capital": "Victoria",
+    "region": "Africa",
+    "area": 452,
+    "bandera": "https://flagcdn.com/w40/sc.png",
+    "simbolo": "🇸🇨"
+  },
+  {
+    "codigo": "SYR",
+    "pais": "Syria",
+    "capital": "Damascus",
+    "region": "Asia",
+    "area": 185180,
+    "bandera": "https://flagcdn.com/w40/sy.png",
+    "simbolo": "🇸🇾"
+  },
+  {
+    "codigo": "TCA",
+    "pais": "Turks and Caicos Islands",
+    "capital": "Cockburn Town",
+    "region": "Americas",
+    "area": 948,
+    "bandera": "https://flagcdn.com/w40/tc.png",
+    "simbolo": "🇹🇨"
+  },
+  {
+    "codigo": "TCD",
+    "pais": "Chad",
+    "capital": "N'Djamena",
+    "region": "Africa",
+    "area": 1284000,
+    "bandera": "https://flagcdn.com/w40/td.png",
+    "simbolo": "🇹🇩"
+  },
+  {
+    "codigo": "TGO",
+    "pais": "Togo",
+    "capital": "Lomé",
+    "region": "Africa",
+    "area": 56785,
+    "bandera": "https://flagcdn.com/w40/tg.png",
+    "simbolo": "🇹🇬"
+  },
+  {
+    "codigo": "THA",
+    "pais": "Thailand",
+    "capital": "Bangkok",
+    "region": "Asia",
+    "area": 513120,
+    "bandera": "https://flagcdn.com/w40/th.png",
+    "simbolo": "🇹🇭"
+  },
+  {
+    "codigo": "TJK",
+    "pais": "Tajikistan",
+    "capital": "Dushanbe",
+    "region": "Asia",
+    "area": 143100,
+    "bandera": "https://flagcdn.com/w40/tj.png",
+    "simbolo": "🇹🇯"
+  },
+  {
+    "codigo": "TKL",
+    "pais": "Tokelau",
+    "capital": "Fakaofo",
+    "region": "Oceania",
+    "area": 12,
+    "bandera": "https://flagcdn.com/w40/tk.png",
+    "simbolo": "🇹🇰"
+  },
+  {
+    "codigo": "TKM",
+    "pais": "Turkmenistan",
+    "capital": "Ashgabat",
+    "region": "Asia",
+    "area": 488100,
+    "bandera": "https://flagcdn.com/w40/tm.png",
+    "simbolo": "🇹🇲"
+  },
+  {
+    "codigo": "TLS",
+    "pais": "Timor-Leste",
+    "capital": "Dili",
+    "region": "Asia",
+    "area": 14874,
+    "bandera": "https://flagcdn.com/w40/tl.png",
+    "simbolo": "🇹🇱"
+  },
+  {
+    "codigo": "TON",
+    "pais": "Tonga",
+    "capital": "Nuku'alofa",
+    "region": "Oceania",
+    "area": 747,
+    "bandera": "https://flagcdn.com/w40/to.png",
+    "simbolo": "🇹🇴"
+  },
+  {
+    "codigo": "TTO",
+    "pais": "Trinidad and Tobago",
+    "capital": "Port of Spain",
+    "region": "Americas",
+    "area": 5130,
+    "bandera": "https://flagcdn.com/w40/tt.png",
+    "simbolo": "🇹🇹"
+  },
+  {
+    "codigo": "TUN",
+    "pais": "Tunisia",
+    "capital": "Tunis",
+    "region": "Africa",
+    "area": 163610,
+    "bandera": "https://flagcdn.com/w40/tn.png",
+    "simbolo": "🇹🇳"
+  },
+  {
+    "codigo": "TUR",
+    "pais": "Türkiye",
+    "capital": "Ankara",
+    "region": "Asia",
+    "area": 783562,
+    "bandera": "https://flagcdn.com/w40/tr.png",
+    "simbolo": "🇹🇷"
+  },
+  {
+    "codigo": "TUV",
+    "pais": "Tuvalu",
+    "capital": "Funafuti",
+    "region": "Oceania",
+    "area": 26,
+    "bandera": "https://flagcdn.com/w40/tv.png",
+    "simbolo": "🇹🇻"
+  },
+  {
+    "codigo": "TWN",
+    "pais": "Taiwan",
+    "capital": "Taipei",
+    "region": "Asia",
+    "area": 36193,
+    "bandera": "https://flagcdn.com/w40/tw.png",
+    "simbolo": "🇹🇼"
+  },
+  {
+    "codigo": "TZA",
+    "pais": "Tanzania",
+    "capital": "Dodoma",
+    "region": "Africa",
+    "area": 945087,
+    "bandera": "https://flagcdn.com/w40/tz.png",
+    "simbolo": "🇹🇿"
+  },
+  {
+    "codigo": "UGA",
+    "pais": "Uganda",
+    "capital": "Kampala",
+    "region": "Africa",
+    "area": 241550,
+    "bandera": "https://flagcdn.com/w40/ug.png",
+    "simbolo": "🇺🇬"
+  },
+  {
+    "codigo": "UKR",
+    "pais": "Ukraine",
+    "capital": "Kyiv",
+    "region": "Europe",
+    "area": 603500,
+    "bandera": "https://flagcdn.com/w40/ua.png",
+    "simbolo": "🇺🇦"
+  },
+  {
+    "codigo": "UMI",
+    "pais": "United States Minor Outlying Islands",
+    "capital": "Sin capital registrada",
+    "region": "Americas",
+    "area": 34.2,
+    "bandera": "https://flagcdn.com/w40/um.png",
+    "simbolo": "🇺🇲"
+  },
+  {
+    "codigo": "URY",
+    "pais": "Uruguay",
+    "capital": "Montevideo",
+    "region": "Americas",
+    "area": 181034,
+    "bandera": "https://flagcdn.com/w40/uy.png",
+    "simbolo": "🇺🇾"
+  },
+  {
+    "codigo": "USA",
+    "pais": "United States",
+    "capital": "Washington D.C.",
+    "region": "Americas",
+    "area": 9372610,
+    "bandera": "https://flagcdn.com/w40/us.png",
+    "simbolo": "🇺🇸"
+  },
+  {
+    "codigo": "UZB",
+    "pais": "Uzbekistan",
+    "capital": "Tashkent",
+    "region": "Asia",
+    "area": 447400,
+    "bandera": "https://flagcdn.com/w40/uz.png",
+    "simbolo": "🇺🇿"
+  },
+  {
+    "codigo": "VAT",
+    "pais": "Vatican City",
+    "capital": "Vatican City",
+    "region": "Europe",
+    "area": 0.44,
+    "bandera": "https://flagcdn.com/w40/va.png",
+    "simbolo": "🇻🇦"
+  },
+  {
+    "codigo": "VCT",
+    "pais": "Saint Vincent and the Grenadines",
+    "capital": "Kingstown",
+    "region": "Americas",
+    "area": 389,
+    "bandera": "https://flagcdn.com/w40/vc.png",
+    "simbolo": "🇻🇨"
+  },
+  {
+    "codigo": "VEN",
+    "pais": "Venezuela",
+    "capital": "Caracas",
+    "region": "Americas",
+    "area": 916445,
+    "bandera": "https://flagcdn.com/w40/ve.png",
+    "simbolo": "🇻🇪"
+  },
+  {
+    "codigo": "VGB",
+    "pais": "British Virgin Islands",
+    "capital": "Road Town",
+    "region": "Americas",
+    "area": 151,
+    "bandera": "https://flagcdn.com/w40/vg.png",
+    "simbolo": "🇻🇬"
+  },
+  {
+    "codigo": "VIR",
+    "pais": "United States Virgin Islands",
+    "capital": "Charlotte Amalie",
+    "region": "Americas",
+    "area": 347,
+    "bandera": "https://flagcdn.com/w40/vi.png",
+    "simbolo": "🇻🇮"
+  },
+  {
+    "codigo": "VNM",
+    "pais": "Vietnam",
+    "capital": "Hanoi",
+    "region": "Asia",
+    "area": 331212,
+    "bandera": "https://flagcdn.com/w40/vn.png",
+    "simbolo": "🇻🇳"
+  },
+  {
+    "codigo": "VUT",
+    "pais": "Vanuatu",
+    "capital": "Port Vila",
+    "region": "Oceania",
+    "area": 12189,
+    "bandera": "https://flagcdn.com/w40/vu.png",
+    "simbolo": "🇻🇺"
+  },
+  {
+    "codigo": "WLF",
+    "pais": "Wallis and Futuna",
+    "capital": "Mata-Utu",
+    "region": "Oceania",
+    "area": 142,
+    "bandera": "https://flagcdn.com/w40/wf.png",
+    "simbolo": "🇼🇫"
+  },
+  {
+    "codigo": "WSM",
+    "pais": "Samoa",
+    "capital": "Apia",
+    "region": "Oceania",
+    "area": 2842,
+    "bandera": "https://flagcdn.com/w40/ws.png",
+    "simbolo": "🇼🇸"
+  },
+  {
+    "codigo": "YEM",
+    "pais": "Yemen",
+    "capital": "Sana'a",
+    "region": "Asia",
+    "area": 527968,
+    "bandera": "https://flagcdn.com/w40/ye.png",
+    "simbolo": "🇾🇪"
+  },
+  {
+    "codigo": "ZAF",
+    "pais": "South Africa",
+    "capital": "Pretoria",
+    "region": "Africa",
+    "area": 1221037,
+    "bandera": "https://flagcdn.com/w40/za.png",
+    "simbolo": "🇿🇦"
+  },
+  {
+    "codigo": "ZMB",
+    "pais": "Zambia",
+    "capital": "Lusaka",
+    "region": "Africa",
+    "area": 752612,
+    "bandera": "https://flagcdn.com/w40/zm.png",
+    "simbolo": "🇿🇲"
+  },
+  {
+    "codigo": "ZWE",
+    "pais": "Zimbabwe",
+    "capital": "Harare",
+    "region": "Africa",
+    "area": 390757,
+    "bandera": "https://flagcdn.com/w40/zw.png",
+    "simbolo": "🇿🇼"
+  }
+]
