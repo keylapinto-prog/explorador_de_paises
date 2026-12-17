@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Explorador de países</title>
+
+<link rel="stylesheet" href="styles.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script src="app.js" defer></script>
+
+</head>
+
+<body>
+
+<header class="hero">
+
+<div class="container">
+
+<p class="eyebrow">PROYECTO DE PROGRAMACIÓN WEB</p>
+
+<h1>Explorador de países</h1>
+
+<p>Consulta, filtra y compara información de países del mundo.</p>
+
+</div>
+
+</header>
+
+
+
+<main class="container">
+
+<section class="panel">
+
+<div class="section-heading">
+
+<div>
+
+<h2>Datos de países</h2>
+
+<p>Los datos se cargan desde una API pública.</p>
+
+</div>
+
+<button id="downloadJson" class="secondary" disabled>Descargar JSON</button>
+
+</div>
+
+
+
+<div class="filters">
+
+<label>
+
+Buscar país o capital
+
+<input id="searchInput" type="search" placeholder="Ej.: Ecuador" disabled>
+
+</label>
+
+<label>
+
+Filtrar por región
+
+<select id="regionFilter" disabled>
+
+<option value="">Todas las regiones</option>
+
+</select>
+
+</label>
+
+</div>
+
+
+
+<p id="status" class="status" role="status">Cargando datos...</p>
+
+<div class="table-wrap">
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Bandera</th>
+
+<th>País</th>
+
+<th>Capital</th>
+
+<th>Región</th>
+
+<th>Superficie territorial (km²)</th>
+
+</tr>
+
+</thead>
+
+<tbody id="countriesBody">
+
+<tr><td colspan="5" class="empty">Esperando datos...</td></tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+<p id="resultCount" class="result-count">0 resultados</p>
+
+</section>
+
+
+
+<section class="panel">
+
+<div class="section-heading">
+
+<div>
+
+<h2>Gráfico de superficie territorial</h2>
+
+<p>Los 10 países con mayor superficie dentro de los resultados actuales.</p>
+
+</div>
+
+</div>
+
+<div class="chart-wrap">
+
+<canvas id="populationChart" aria-label="Gráfico de población por país"></canvas>
+
+</div>
+
+</section>
+
+
+
+<footer>
+
+Fuente de datos: <a href="https://restcountries.com/" target="_blank" rel="noopener">REST Countries API</a>.
+
+Proyecto académico realizado con HTML, CSS, JavaScript y DOM.
+
+</footer>
+
+</main>
+
+</body>
+
+</html>
